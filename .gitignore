@@ -1,0 +1,11 @@
+*.h5
+*.keras
+*.pt
+*.pth
+*.zip
+dataset/
+split_dataset/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
