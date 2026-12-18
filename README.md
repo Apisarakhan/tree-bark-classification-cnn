@@ -1,6 +1,6 @@
 # Tree Bark Classification (15 Species)
 
-Image classification project comparing three CNN transfer-learning models (**EfficientNetV2-S**, **ResNet-50**, and **ConvNeXt-Tiny**) on a 15-species tree bark dataset using TensorFlow / Keras.
+Image classification project comparing three CNN transfer-learning models (EfficientNetV2-S, ResNet-50, and ConvNeXt-Tiny) on a 15-species tree bark dataset using TensorFlow / Keras.
 
 ## Results (Test Set: 795 images, 53 per species)
 
@@ -14,9 +14,9 @@ Image classification project comparing three CNN transfer-learning models (**Eff
 
 - Train: 3,705 images (15 classes)
 - Validation: 795 images (15 classes)
-- Test: 795 images (15 classes × 53 images)
+- Test: 795 images (15 classes, 53 per class)
 
 ## Structure
 
-- `notebooks/` — Training and evaluation notebooks for all 3 models (run on Google Colab GPU)
-- `results/` — Exported per-class and summary evaluation spreadsheets (`.xlsx`)
+- `notebooks/`: Training and evaluation notebooks for all 3 models (Colab GPU)
+- `results/`: Exported per-class and summary evaluation spreadsheets (`.xlsx`)
